@@ -1,0 +1,256 @@
+<!--
+  index.html
+  Main HTML file for Police Department website.
+  Structure: Header, Hero, About, Services, News, Officers, Contact, Footer.
+  Uses only HTML and CSS (see styles.css).
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>City Police Department</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header with logo and navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-content">
+      <a href="#home" class="logo">
+        <!-- Replace with actual logo image -->
+        <img src="assets/logo.png" alt="City Police Department Logo" height="48">
+      </a>
+      <nav aria-label="Main navigation" class="main-nav">
+        <ul>
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#news" class="nav-link">News</a></li>
+          <li><a href="#officers" class="nav-link">Officers</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main role="main" id="home">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <div>
+          <h1>Serving &amp; Protecting Our Community</h1>
+          <p>Your safety is our top priority. Trust, integrity, and service — every day.</p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">Report Crime</a>
+            <a href="#contact" class="btn btn-secondary">Contact Us</a>
+          </div>
+        </div>
+        <!-- Replace with actual hero image -->
+        <img src="assets/hero.jpg" alt="Police officers in action" class="hero-img">
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container about-grid">
+        <!-- Replace with actual about image -->
+        <img src="assets/about.jpg" alt="Community policing" class="about-img">
+        <div>
+          <h2>About Us</h2>
+          <p class="mission">
+            Our mission is to uphold the law, protect the public, and foster trust through community engagement and professional service.
+          </p>
+          <p>
+            The City Police Department is committed to building strong partnerships with our residents, ensuring a safe and vibrant community for all.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+      <div class="container">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+          <article class="service-card">
+            <!-- Replace with actual icon -->
+            <img src="assets/service-emergency.png" alt="Emergency Response Icon" class="service-icon">
+            <h3>Emergency Response</h3>
+            <p>Rapid response to emergencies, 24/7, ensuring public safety and security.</p>
+            <a href="#contact" class="learn-more">Learn more</a>
+          </article>
+          <article class="service-card">
+            <img src="assets/service-crime.png" alt="Crime Reporting Icon" class="service-icon">
+            <h3>Crime Reporting</h3>
+            <p>Report crimes easily and confidentially to help keep our city safe.</p>
+            <a href="#contact" class="learn-more">Learn more</a>
+          </article>
+          <article class="service-card">
+            <img src="assets/service-community.png" alt="Community Policing Icon" class="service-icon">
+            <h3>Community Policing</h3>
+            <p>Engaging with residents to solve problems and build trust together.</p>
+            <a href="#contact" class="learn-more">Learn more</a>
+          </article>
+          <article class="service-card">
+            <img src="assets/service-traffic.png" alt="Traffic Safety Icon" class="service-icon">
+            <h3>Traffic Safety</h3>
+            <p>Promoting safe roads through education, enforcement, and outreach.</p>
+            <a href="#contact" class="learn-more">Learn more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="news">
+      <div class="container">
+        <h2>Latest News &amp; Announcements</h2>
+        <div class="news-list">
+          <article class="news-item">
+            <time datetime="2024-06-01" class="news-date">June 1, 2024</time>
+            <h3>Community Safety Fair This Saturday</h3>
+            <p>Join us for our annual Safety Fair with demonstrations, food, and fun for the whole family. Meet your local officers!</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2024-05-20" class="news-date">May 20, 2024</time>
+            <h3>New Crime Reporting Hotline Launched</h3>
+            <p>We have launched a new confidential hotline for reporting crimes and suspicious activity. Your voice matters.</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2024-05-10" class="news-date">May 10, 2024</time>
+            <h3>Officer Johnson Receives Medal of Valor</h3>
+            <p>Congratulations to Officer Johnson for outstanding bravery and dedication to our community.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Officers Section -->
+    <section id="officers" class="officers">
+      <div class="container">
+        <h2>Meet Our Officers</h2>
+        <div class="officers-grid">
+          <article class="officer-card">
+            <!-- Replace with actual officer photo -->
+            <img src="assets/officer-1.png" alt="AC Muhammad" class="officer-photo">
+            <h3>AC Muhammad Zeeshan</h3>
+            <p>Chief of Police</p>
+            <p>Ext. 101</p>
+          </article>
+          <article class="officer-card">
+            <img src="assets/officer-2.jpg" alt="Captain Muhammad" class="officer-photo">
+            <h3>Captain Muhammad</h3>
+            <p>Captain</p>
+            <p>Ext. 102</p>
+          </article>
+          <article class="officer-card">
+            <img src="assets/officer-3.jpg" alt="Lieutenant Sarah Kim" class="officer-photo">
+            <h3>Lieutenant Sarah Kim</h3>
+            <p>Lieutenant</p>
+            <p>Ext. 103</p>
+          </article>
+          <article class="officer-card">
+            <img src="assets/officer-4.jpg" alt="Sergeant Alex Brown" class="officer-photo">
+            <h3>Sergeant Alex Brown</h3>
+            <p>Sergeant</p>
+            <p>Ext. 104</p>
+          </article>
+          <article class="officer-card">
+            <img src="assets/officer-5.jpg" alt="Officer Emily Davis" class="officer-photo">
+            <h3>Officer Emily Davis</h3>
+            <p>Patrol Officer</p>
+            <p>Ext. 105</p>
+          </article>
+          <article class="officer-card">
+            <img src="assets/officer-6.jpg" alt="Officer Michael Lee" class="officer-photo">
+            <h3>Officer Michael Lee</h3>
+            <p>Patrol Officer</p>
+            <p>Ext. 106</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container contact-grid">
+        <div>
+          <h2>Contact Us</h2>
+          <form aria-labelledby="contact-form-title" class="contact-form" method="post" action="mailto:info@citypolice.gov">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required autocomplete="name">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+          <p class="mailto-fallback">
+            Or email us directly: <a href="mailto:info@citypolice.gov">info@citypolice.gov</a>
+          </p>
+        </div>
+        <div class="contact-info">
+          <h3>Headquarters</h3>
+          <address>
+            123 Main Street<br>
+            Samungli Road, Quetta
+          </address>
+          <p>
+            <strong>Phone:</strong> <a href="tel:+1234567890">(123) 456-7890</a><br>
+            <strong>Email:</strong> <a href="mailto:info@citypolice.gov">info@citypolice.gov</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Office Hours</h4>
+        <p>
+          Mon–Fri: 8:00am – 6:00pm<br>
+          Sat: 9:00am – 1:00pm<br>
+          Sun: Closed
+        </p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <!-- Replace with actual SVGs or icons -->
+          <a href="#" aria-label="Facebook" class="social-icon">
+            <!-- Example SVG placeholder -->
+            <svg width="24" height="24" aria-hidden="true"><rect width="24" height="24" fill="#fff"/><text x="6" y="18" font-size="14" fill="#1a237e">F</text></svg>
+          </a>
+          <a href="#" aria-label="Twitter" class="social-icon">
+            <svg width="24" height="24" aria-hidden="true"><rect width="24" height="24" fill="#fff"/><text x="6" y="18" font-size="14" fill="#1a237e">T</text></svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="social-icon">
+            <svg width="24" height="24" aria-hidden="true"><rect width="24" height="24" fill="#fff"/><text x="4" y="18" font-size="14" fill="#1a237e">IG</text></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2024 City Police Department. All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>
